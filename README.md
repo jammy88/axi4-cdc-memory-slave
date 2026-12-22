@@ -8,7 +8,7 @@ SystemVerilog testbench with SVA, functional coverage and a Python multi-seed re
 
 | | |
 |---|---|
-| Regression | 21 seeds × 7 clock ratios (`mem_clk` : `clk` from 4:1 to 1:4), all passing |
+| Regression | 21 seeds spread over 7 clock ratios (`mem_clk` : `clk` from 4:1 to 1:4, 3 seeds each), all passing |
 | Stimulus | 25,977 constrained-random transactions, 186,443 scoreboard checks |
 | Assertions | 19 SVA properties, 0 failures |
 | Functional coverage | 100% merged across seeds |
