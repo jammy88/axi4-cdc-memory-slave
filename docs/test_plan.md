@@ -49,7 +49,7 @@ with a rerun command for any failure.
 
 | Criterion | Target | Result |
 |---|---|---|
-| Regression runs | All pass | 21 of 21 (21 seeds × 7 clock ratios) |
+| Regression runs | All pass | 21 of 21 (7 clock ratios, 3 seeds each) |
 | Random transactions | – | 25,977 (186,443 scoreboard checks) |
 | Assertion failures | 0 | 0 (19 assertions) |
 | Merged functional coverage | 100% | 100% |
